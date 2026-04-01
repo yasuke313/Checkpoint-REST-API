@@ -1,0 +1,16 @@
+{
+  "name": "node-rest-api",
+  "version": "1.0.0",
+  "description": "A REST API built with Express and Mongoose",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.10.9",
+    "dotenv": "^8.2.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
